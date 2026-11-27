@@ -1,0 +1,22 @@
+# Credenciales privadas
+/config/conexion.php
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Respaldos
+/backups/
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos de Windows
+Thumbs.db
+desktop.ini
